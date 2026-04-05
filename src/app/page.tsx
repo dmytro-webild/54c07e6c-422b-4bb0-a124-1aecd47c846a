@@ -68,23 +68,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg?_wi=1",
           imageAlt: "Juicy Gourmet Burger",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-fried-meat-with-fried-zucchini-grape-branch-statue-head-round-plate_176474-3089.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-fried-meat-with-fried-zucchini-grape-branch-statue-head-round-plate_176474-3089.jpg?_wi=1",
           imageAlt: "Restaurant Atmosphere",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients-wooden-table_23-2148235013.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients-wooden-table_23-2148235013.jpg?_wi=1",
           imageAlt: "Fresh Ingredients",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-homemade-sandwich-fork-ketchup-fries-black-board-gray-isolated-surface_179666-42491.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-homemade-sandwich-fork-ketchup-fries-black-board-gray-isolated-surface_179666-42491.jpg?_wi=1",
           imageAlt: "Burger and Fries Meal",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-big-tasty-burger-staying-plate_651396-1064.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-big-tasty-burger-staying-plate_651396-1064.jpg?_wi=1",
           imageAlt: "Close up burger shot",
         },
         {
@@ -155,7 +155,7 @@ export default function LandingPage() {
           handle: "@hatem_m",
           testimonial: "Burger bnina barcha 🔥 n3awed nji kol jem3a",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg?_wi=2",
           imageAlt: "gourmet burger close up delicious",
         },
         {
@@ -164,7 +164,7 @@ export default function LandingPage() {
           handle: "@amira_s",
           testimonial: "Service rapide w qualité top 💯",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-fried-meat-with-fried-zucchini-grape-branch-statue-head-round-plate_176474-3089.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-fried-meat-with-fried-zucchini-grape-branch-statue-head-round-plate_176474-3089.jpg?_wi=2",
           imageAlt: "burger restaurant interior vibrant",
         },
         {
@@ -173,7 +173,7 @@ export default function LandingPage() {
           handle: "@slim_k",
           testimonial: "A7sen burger fi Ariana 🍔🔥",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients-wooden-table_23-2148235013.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients-wooden-table_23-2148235013.jpg?_wi=2",
           imageAlt: "fresh burger ingredients table",
         },
         {
@@ -182,7 +182,7 @@ export default function LandingPage() {
           handle: "@nour_b",
           testimonial: "Frites w sauces haja o5ra 😍",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-homemade-sandwich-fork-ketchup-fries-black-board-gray-isolated-surface_179666-42491.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-homemade-sandwich-fork-ketchup-fries-black-board-gray-isolated-surface_179666-42491.jpg?_wi=2",
           imageAlt: "fries and burger combo plate",
         },
         {
@@ -191,7 +191,7 @@ export default function LandingPage() {
           handle: "@riadh_d",
           testimonial: "تجربة لا تنسى، البرجر رائع واللحم طازج جداً.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-big-tasty-burger-staying-plate_651396-1064.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-big-tasty-burger-staying-plate_651396-1064.jpg?_wi=2",
           imageAlt: "gourmet burger close up detail",
         },
       ]}
@@ -260,7 +260,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/hipster-with-stylish-haircut-beard-sits-table-roadside-cafe-drinks-soda-hot-day_613910-19633.jpg?_wi=3"
       logoText="Hamburgasme"
       columns={[
         {
