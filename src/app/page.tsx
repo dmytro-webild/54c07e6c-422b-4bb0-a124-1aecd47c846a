@@ -98,6 +98,8 @@ export default function LandingPage() {
       <FaqSplitText
       useInvertedBackground={false}
       faqsAnimation="slide-up"
+      sideTitle="أسئلة متكررة"
+      sideDescription="إليك الإجابات على أكثر الأسئلة شيوعاً حول مطعم هامبرغاسم."
       faqs={[
         { id: "f1", title: "أين يقع المطعم؟", content: "نحن نتواجد في Av. Mustapha Hjeij, Ariana." },
         { id: "f2", title: "هل يتوفر التوصيل؟", content: "نعم، نوفر خدمة التوصيل السريع إلى مختلف مناطق أريانة." },
